@@ -1,0 +1,10 @@
+export { dsaQuestions } from "./dsaQuestions";
+export { hrQuestions } from "./hrQuestions";
+export { osQuestions } from "./osQuestions";
+export { dbmsQuestions } from "./dbmsQuestions";
+export { cnQuestions } from "./cnQuestions";
+export { oopQuestions } from "./oopQuestions";
+export { reactQuestions } from "./reactQuestions";
+export { javascriptQuestions } from "./javascriptQuestions";
+export { pythonQuestions } from "./pythonQuestions";
+export { aptitudeQuestions } from "./aptitudeQuestions";

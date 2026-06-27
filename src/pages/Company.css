@@ -1,0 +1,75 @@
+.company-page{
+    min-height:100vh;
+    background:#0f172a;
+    color:white;
+    padding:40px;
+}
+
+.company-page h1{
+    text-align:center;
+    font-size:45px;
+}
+
+.company-subtitle{
+    text-align:center;
+    color:#cbd5e1;
+    margin-bottom:40px;
+}
+
+.company-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+}
+
+.company-card{
+
+background:#1e293b;
+
+padding:30px;
+
+border-radius:20px;
+
+text-align:center;
+
+transition:.3s;
+
+cursor:pointer;
+
+}
+
+.company-card:hover{
+
+transform:translateY(-8px);
+
+background:#2563eb;
+
+}
+
+.company-card h2{
+
+margin-bottom:15px;
+
+}
+
+.company-card button{
+
+margin-top:20px;
+
+padding:12px 20px;
+
+border:none;
+
+border-radius:12px;
+
+background:#38bdf8;
+
+font-weight:bold;
+
+cursor:pointer;
+
+}
