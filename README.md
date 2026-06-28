@@ -1,16 +1,97 @@
-# React + Vite
+# 🚀 InterviewPilot AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered interview preparation platform built using **React.js**, **Vite**, **JavaScript**, and the **Gemini API**.
 
-Currently, two official plugins are available:
+It helps students prepare for technical and HR interviews through AI-generated questions, mock interviews, camera-based practice, resume analysis, and performance tracking.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* 🤖 AI Mock Interview
+* 🎥 Camera Mock Interview
+* 🏢 Company-wise Interview Preparation
+* 💻 DSA Practice
+* 🎤 HR Interview Practice
+* 📄 Resume Analyzer
+* ⚡ AI Question Generator
+* 📈 Progress Tracker
+* 🎙️ Voice Input (Speech Recognition)
+* 👤 User Profile
+* 🔥 Daily Challenge
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+* React.js
+* JavaScript (ES6+)
+* Vite
+* React Router
+* Gemini API
+* HTML5
+* CSS3
+* Local Storage
+* Speech Recognition API
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+ ├── components/
+ ├── pages/
+ ├── services/
+ ├── data/
+ ├── assets/
+ └── App.jsx
+```
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/TanuBhati0718/InterviewPilot-AI.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the project:
+
+```bash
+npm run dev
+```
+
+---
+
+## 🎯 Future Improvements
+
+* Firebase Authentication
+* Real AI Resume Scoring
+* Live Coding Interview
+* Interview History
+* Cloud Database
+* AI Performance Analytics
+
+---
+
+## 👩‍💻 Developer
+
+**Tanu Bhati**
+
+B.Tech CSE Student
+
+GitHub:
+https://github.com/TanuBhati0718
+
+---
+
+⭐ If you like this project, don't forget to star the repository.
